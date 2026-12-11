@@ -1,0 +1,5 @@
+#!/bin/sh
+# Reject known malware persistence before it can re-enter the repo.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+node scripts/check-malware.js
