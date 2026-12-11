@@ -1,5 +1,11 @@
 node_modules
 dist
+coverage
+.cache
+logs
+*.log
+tsconfig.tsbuildinfo
+.DS_Store
 .git
 .gitignore
 .env
