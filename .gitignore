@@ -20,8 +20,6 @@ lerna-debug.log*
 logs/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # OS files
@@ -54,3 +52,4 @@ uploads/resumes/*
 !uploads/resumes/.gitkeep
 
 branch_structure.json
+config.bat
