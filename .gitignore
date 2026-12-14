@@ -20,10 +20,9 @@ lerna-debug.log*
 logs/
 
 # Environment variables
-.env.development.local
-.env.test.local
-.env.production.local
-.env.*.local
+.env
+.env.*
+!.env.example
 
 # OS files
 .DS_Store
@@ -36,11 +35,6 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
-
-# Malware / fake asset vectors seen in this repo (do not track)
-*.orc
-**/prisma/migrations/**/public/
-public/fonts/fa-solid-500.woff2
 
 # TypeScript incremental cache
 *.tsbuildinfo
@@ -60,6 +54,3 @@ uploads/resumes/*
 !uploads/resumes/.gitkeep
 
 branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
